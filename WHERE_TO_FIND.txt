@@ -1,0 +1,96 @@
+WHERE TO FIND THE BANNERS
+
+1. SOLD
+Shops have a banner at their next restock, usually about two, and most also sell its blueprint (450 cats) for the clothing bench (1 Fabrics).
+
+Holy Nation        armouries, armour and travel shops in Holy Nation towns; Holy Nation caravans
+United Cities      armour shops, armouries and the travel shop in United Cities towns
+Shek Kingdom       armour shops in Shek towns; the travel shop in Squin
+Swamp Hounds       the smithy and travel shop in Shark; the travel shop in Rot
+Tech Hunters       their armour and adventure shops, also in other factions' towns
+Anti-Slavers       the adventure shop in Spring and in The Free City
+Western Hive       hive traders and hive caravans
+Traders Guild      only its caravans, which also carry United Cities, Shek Kingdom, Swamp Hounds, Tech Hunters and Western Hive banners
+Crab Raiders       crab smithies in Crab Town and Crab Village
+Cannibal Hunters   traders in their hall in The Bastion
+Slave Traders      clothing shops in Slave Markets and Eyesocket
+Flotsam Ninjas     the armoury in Flotsam Village
+Nomads             Cornelius in Settled Nomad Village; travelling Nomad merchants
+Stone Rats         the travel shop in Stone Rat Village
+Mongrel            armour, clothing and travel shops in Mongrel
+Swampers           smithy and travel shop in Shark; the travel shop in Swamp Village
+Skeletons          the Armour King in Drowned Ruins
+Deadcat            the travel shop in the Fishing Village
+
+Only after the faction has taken over a town:
+Empire Peasants    Bark, Heft, Heng and Sho-Battai
+Kral's Chosen      Squin, Stack and Bad Teeth
+Mercenary Guild    Manhunter Base
+Free Traders       Drifter's Last
+
+Your own faction's seven banners (Beak Thing, Crossed Cleavers, Bonedog, Bloody Hand, Empty Bowl, Beep, Triquetra) are not sold. Craft them at the
+clothing bench for 1 Fabrics once Clothing Manufacture is researched. They take your faction's two colours.
+
+
+2. LOOTED: WHO CARRIES A BANNER
+
+One random member of each squad below wears the faction's banner. Forty-three factions have at least one such squad.
+Travelling squads that another mod adds for these factions carry it too.
+Many squads only exist in some states of the world. The usual ones at the start of a game come first.
+Taken from the game's data files.
+
+The Holy Nation    Holy Army and Inquisitor patrols, the prisoner caravan and the trade caravan (Okran's Pride, Okran's Gulf, Okran's Valley,
+                   Bast, Skimsands); attacks on your base; stragglers all over the north once its leaders are gone
+United Cities      Empire army patrols (Great Desert, Heng, Bast, Skimsands, Stormgap Coast, The Hook), noble hunters, tax collectors, elite
+                   bounty hunters and armies sent after you; bandits made of old soldiers once the Empire falls
+Shek Kingdom       patrols and scouts (Stenn Desert, Spider Plains), attacks on your base; patrols further north after Holy Nation leaders die
+Swamp Hounds       town patrol around the swamp town of Rot, visits and attacks on your base
+Traders Guild      trade caravans almost everywhere, as long as Longen lives; the Guild's visitors to your base
+Tech Hunters       only the ruin explorers (Forbidden Isle, Leviathan Coast, Shun)
+Anti-Slavers       groups that come to help or attack your base; patrols (Heng, Great Desert, Stormgap Coast) only after slaver bosses are gone
+Western Hive       merchant caravans (Vain, Flats Lagoon, Heng, Great Desert, Stenn Desert); hive bandits after the queen is gone
+Southern Hive      patrols and scouts (Royal Valley, Greyshelf, Stobe's Gamble); invasions further north if the Western queen is gone
+Crab Raiders       patrols and scouts (Greenbeach, The Crags, The Pits, Stobe's Garden, Stobe's Gamble, Sniper Valley), raids, crab tournaments
+Empire Peasants    only the vagrants of the Vagrant Camps
+Kral's Chosen      patrols (Stenn Desert, Spider Plains, New Kralia), raids
+Second Empire      Skeleton Legion forces, scouts, screamer units and thralls (Ashlands; scouts also in the Sonorous Dark)
+Skin Bandits       patrols (Sonorous Dark; The Crags and The Pits once the Skeleton Bandit Elder is dead), raids on your base
+Cannibal Hunters   patrols and camps (Cannibal Plains, Hidden Forest, Northern Coast, Sinkuun)
+Skeleton Bandits   patrols (The Crags, The Pits, Stobe's Garden, Stobe's Gamble), as long as their Elder lives
+Reavers            patrols (Stobe's Garden, The Outlands, The Crags, The Pits East, Greenbeach; Reaver Camp and Ark), slave raids on your base;
+                   Stormgap Coast, The Eye and Heng once United Cities nobles there are dead. Only as long as Valamon lives
+Slave Traders      slave caravans (Great Desert, Heng, Grey Desert, The Hook, Stormgap Coast) and slave hunters (Border Zone, Great Desert), as long
+                   as the slave masters live; slave raids on your base. Slaves in a caravan never carry it
+Flotsam Ninjas     patrols (Hidden Forest, Northern Coast; Okran's Gulf and Okran's Valley after Holy Nation leaders die), allies who come to help you
+Holy Nation        escaped holy servants (mostly Dreg; also Okran's Valley, Okran's Gulf, Okran's Pride, Fog Islands, Border Zone, Vain, Cannibal
+Outlaws            Plains, Skinner's Roam) and escaped slaves of the Holy Nation (Dreg)
+Nomads             travelling merchants (Border Zone, Dreg, Flats Lagoon, Great Desert, Grey Desert, Heng, Hidden Forest, Okran's Gulf, Shem,
+                   Sinkuun, Stenn Desert), goat herders (Dreg, Sinkuun, Goat Herder's Camp), nomads (Shem); merchants who visit your base
+Mercenary Guild    wandering mercenaries (Heng, Skimsands, Great Desert, The Hook, Okran's Gulf, Okran's Pride) and the Mercenary Camp
+Dust Bandits       squads (Border Zone, Okran's Pride, Shem, Skinner's Roam) and the raiders of the Dust Bandit Camp; their armies sent after you
+Cannibals          raiding groups (Cannibal Plains, Darkfinger, Hidden Forest, Northern Coast, Purple Sands, Berserker Country, Bast), starving ones
+                   further south (Dreg, Okran's Valley), around their villages, raids on your base
+Manhunters         patrols (Heng, Skimsands, The Eye, Great Desert, The Hook), as long as slave masters there live
+Rebel Farmers      squads (Heng, Great Desert, Grey Desert, Sinkuun, Skimsands, Bast, Stormgap Coast, The Hook), Raider Camp, Vagrant Camp, food raids;
+                   the Rebel Swordsmen who follow after Tengu's or Merin's death carry the same banner
+Sand Ninjas        cells and their Jounin (Great Desert, The Eye, Spine Canyon), raids on your base
+Band of Bones      squads (Spider Plains, Bonefields, High Bonefields, Shem, Shun, The Hook, The Swamp), Exile Camp, raids on your base
+Berserkers         squads (Berserker Country, Cannibal Plains, Spider Plains, Stenn Desert; Okran's Gulf once Seta is dead)
+Black Dog          extortionists (Flats Lagoon, Grey Desert, Stormgap Coast, The Outlands), visits and attacks on your base
+Stone Rats         squads around Stone Rat Village, attacks on your base
+Yabuta Outlaws     patrols (Great Desert, Heng, Bast, Grey Desert, Sinkuun, Skimsands, The Hook), as long as Yabuta lives
+Swamp Ninjas       patrols (The Swamp, South Wetlands)
+Red Sabres         patrols (The Swamp, South Wetlands), attacks on your base
+Black Dragon       squads of the Black Dragon Ninjas (Stobe's Garden) and raids, as long as Dimak lives
+United Heroes      patrols of the United Heroes League (Great Desert, Heng), and the hired thugs in Traders Guild attacks
+Scavengers         squads (Sniper Valley, Stobe's Gamble, Stobe's Garden, Stormgap Coast, The Crags, The Outlands, The Pits, The Pits East)
+Vagrants           bandits (Heng, Great Desert), as long as Longen lives
+Thrall Masters     thralls (Venge, Grey Desert, The Eye)
+Grayflayers        one smuggler caravan (Grey Desert)
+Gorrillo Bandits   squads (Bonefields, Flats Lagoon), as long as their leader lives
+Skeletons          rarely: the Skeleton rebels (Okran's Valley, Northern Coast, Wend), when more than one goes together
+Fogmen             packs of every size, some led by a Fog Prince (Fog Islands), nests (Fog Deathyard), lost ones when more than one goes together (Dreg), raids.
+                   In a pack led by a Fog Prince the Prince carries it, always High, Specialist or Masterwork
+
+NO BANNER
+Lone travellers, town guards, residents, shop staff, animals and slaves; drifters, other escaped slaves and lost hivers, who have no faction to show.

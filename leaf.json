@@ -1,0 +1,259 @@
+{
+  "leaf": 1,
+  "mod": "Sashimono: Banners of the Wasteland",
+  "_comment": "Each banner has its own cloth skeleton (rig_mesh): the panel is pinned along the whole crossbar, and the tassels, ribbon and bones are chains. gravity = weight, wind_drag = how much wind and speed push it.",
+  "items": [
+    {
+      "mesh": "Banner.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beep_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beep_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_HolyNation_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_HolyNation_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_UnitedCities_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_UnitedCities_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ShekKingdom_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ShekKingdom_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fogmen_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fogmen_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    }
+  ]
+}

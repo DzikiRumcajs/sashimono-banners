@@ -1,0 +1,9 @@
+{
+  "id": "banner.slot",
+  "version": "1.6.0",
+  "apiVersion": 4,
+  "assemblies": ["BannerSlot.dll"],
+  "entry": "BannerSlot.BannerMod",
+  "characterSurface": { "file": "wet.glsl" },
+  "gameVersion": ">=0.49.0"
+}

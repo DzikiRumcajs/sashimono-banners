@@ -13,14 +13,14 @@ It needs Meitou Client 0.49 or newer and does not work in the original Kenshi or
 
 | Path | What it is |
 | --- | --- |
-| `src/BannerMod.cs` | The plugin: slot, quality looks, squads that carry banners, cloth, storms, rain, settings |
-| `src/BannerHeading.cs` | The "Banners" heading in the crafting list |
-| `src/BannerBlood.cs` | Blood on the banners |
-| `src/BannerSlot.csproj` | Project file that builds `BannerSlot.dll` |
-| `mod/wet.glsl` | Shader for rain and blood |
-| `mod/Banner.mod` | Items, blueprints and shops. Open it with Kenshi's Forgotten Construction Set |
-| `mod/leaf.json` | How LEAF moves each banner |
-| `mod/meitou.json` | Tells Meitou how to load the plugin |
+| `BannerMod.cs` | The plugin: slot, quality looks, squads that carry banners, cloth, storms, rain, settings |
+| `BannerHeading.cs` | The "Banners" heading in the crafting list |
+| `BannerBlood.cs` | Blood on the banners |
+| `BannerSlot.csproj` | Project file that builds `BannerSlot.dll` |
+| `wet.glsl` | Shader for rain and blood |
+| `Banner.mod` | Items, blueprints and shops. Open it with Kenshi's Forgotten Construction Set |
+| `leaf.json` | How LEAF moves each banner |
+| `meitou.json` | Tells Meitou how to load the plugin |
 
 The models, textures and icons are not in this repository because of their size (about 370 MB). They are in the Steam and Nexus downloads.
 
@@ -29,25 +29,24 @@ The models, textures and icons are not in this repository because of their size 
 You need the [.NET SDK](https://dotnet.microsoft.com/download) 10 and an unpacked Meitou Client.
 
 ```
-cd src
 dotnet build -c Release -p:MeitouDir="C:\path\to\Meitou"
 ```
 
-`MeitouDir` is the folder that holds `MeitouClient.dll`. The result is `src/bin/Release/net10.0/BannerSlot.dll`.
+`MeitouDir` is the folder that holds `MeitouClient.dll`. The result is `bin/Release/net10.0/BannerSlot.dll`.
 
 Built with .NET SDK 10.0.116 against the Linux release of Meitou 0.49.1, it is byte for byte the DLL in the released mod.
 
 ## Try your build
 
 1. Install the mod from Steam or Nexus.
-2. Replace `BannerSlot.dll` in the mod's `Banner` folder with yours. If you changed files in `mod/`, copy those too.
+2. Replace `BannerSlot.dll` in the mod's `Banner` folder with yours. If you changed `Banner.mod`, `leaf.json`, `meitou.json` or `wet.glsl`, copy those too.
 3. Start the game through the Meitou Launcher with Banner enabled.
 
 In multiplayer the server and every player need exactly the same files.
 
 ## Licence
 
-The code (everything in `src/`, and `mod/wet.glsl`) is free software under the GNU General Public License, version 3 or later. See [LICENSE](LICENSE).
+The code (the `.cs` and `.csproj` files and `wet.glsl`) is free software under the GNU General Public License, version 3 or later. See [LICENSE](LICENSE).
 
 The permissions for the rest of the mod are on its [Nexus page](https://www.nexusmods.com/kenshi/mods/2373).
 

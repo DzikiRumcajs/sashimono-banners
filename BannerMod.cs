@@ -26,8 +26,8 @@ using Meitou.Simulation.Items;
 using Meitou.Simulation.Population;
 using Meitou.Simulation.Saving;
 
-[assembly: System.Reflection.AssemblyVersion("1.6.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.6.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.7.2.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.7.2.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETCoreApp,Version=v11.0")]
 
 namespace BannerSlot;
@@ -40,9 +40,8 @@ public sealed class BannerMod : IMod
 
     public void Initialize(ModContext context)
     {
-        // 2 x 2 cells, level with the neck slot another mod adds at 366, 236, with one empty cell (25) between them.
+        SlotPlace.Add(context);
         BannerSettings.Add(context);
-        context.AddEquipmentSlot(new ModSlot("banner", FcsSlot, 2, 2, 291, 236) { Label = "BANNER" });
         // A category of their own in the debug menu's Items window: its search stops at 100 entries, and every banner takes six (one per quality).
         foreach (var record in context.Data.OfType(FcsRecordType.Armour))
             if (BannerLooks.IsOurs(record.StringId)) context.AddItemPickerCategory(record.StringId, "Banners");
@@ -58,6 +57,7 @@ public sealed class BannerMod : IMod
         GroundLook.Add(context);
         BannerBlood.Add(context);
         RainLook.Add(context);
+        BannerShops.Add(context);
         context.AddSystem("banner-bearers", ctx => new BannerBearers(ctx.Data, context.RngPurpose, context.Log), SystemAnchor.End);
 
         s_db = context.Data;
@@ -163,6 +163,12 @@ public sealed class BannerSettings
     [Setting("Rain on poles and cloth", Hint = "Wet cloth is darker, and water drops stand on the poles, metal and bones. The drops also need Meitou's graphics settings \"Advanced materials\" and \"Water beads\" switched on. Without them only the cloth changes.")]
     public bool Rain { get; set; } = true;
 
+    [Setting("Distance from the left edge", SubGroup = "Banner slot in the inventory", Hint = "Moves the Banner slot sideways in the character window, for when another mod has a slot in the same place. The slot moves at once.", Min = 5, Max = 475, Step = 1)]
+    public int SlotLeft { get => SlotPlace.Left; set => SlotPlace.Left = value; }
+
+    [Setting("Distance from the top edge", SubGroup = "Banner slot in the inventory", Hint = "Moves the Banner slot up and down in the character window. The slot moves at once.", Min = 50, Max = 560, Step = 1)]
+    public int SlotTop { get => SlotPlace.Top; set => SlotPlace.Top = value; }
+
     public static void Add(ModContext context)
     {
         try
@@ -174,6 +180,25 @@ public sealed class BannerSettings
             context.Log("no settings page for the banners: " + e.Message);
         }
     }
+}
+
+/// <summary>
+/// The Banner slot and its place in the character window, in the window's own units (it is about 530 wide and 616 high, a cell is 25). Meitou reads
+/// the place from the slot each time it lays the window out, so a slot that is given a new place moves without a restart. Only this player's
+/// window changes: saves and hosted games know the slot by its name.
+/// </summary>
+static class SlotPlace
+{
+    // 2 x 2 cells. The usual place is level with the neck slot another mod adds at 366, 236, with one empty cell between them.
+    static readonly ModSlot s_slot = new("banner", BannerMod.FcsSlot, 2, 2, 291, 236) { Label = "BANNER" };
+
+    public static int Left { get => s_slot.X; set => Move(nameof(ModSlot.X), value); }
+    public static int Top { get => s_slot.Y; set => Move(nameof(ModSlot.Y), value); }
+
+    public static void Add(ModContext context) => context.AddEquipmentSlot(s_slot);
+
+    /// <summary>The slot's numbers are meant to be set only while it is made; reflection may still set them later.</summary>
+    static void Move(string side, int value) => typeof(ModSlot).GetProperty(side)!.SetValue(s_slot, value);
 }
 
 /// <summary>Everything the banners need from LEAF, set up once, as soon as LEAF is loaded.</summary>
@@ -255,6 +280,39 @@ static class LeafRules
 }
 
 /// <summary>
+/// The method in which LEAF moves a cape. Up to LEAF 0.6.33 the game's frames went through CapeChar.Step. Since 0.6.34 they go straight to StepExtra, and
+/// Step only passes calls on to it, so whatever is hung on Step alone never runs in the game.
+/// </summary>
+static class LeafStep
+{
+    const BindingFlags Any = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
+
+    public static MethodInfo? Of(Type cape) => cape.GetMethod("StepExtra", Any) ?? cape.GetMethod("Step", Any);
+
+    /// <summary>Moves a cape once more with the capsules it has already, or nothing when this version of LEAF is built differently.</summary>
+    public static Action<object, Matrix4x4[], Matrix4x4[], Matrix4x4>? Again(Type cape, MethodInfo step)
+    {
+        var parameters = step.GetParameters();
+        if (step.Name == "Step")
+        {
+            if (parameters.Length != 6 || cape.GetField("_extraKey", Any) is not { } used) return null;
+            return (wearer, bones, previous, world) => step.Invoke(wearer, [bones, previous, world, 1f, null, used.GetValue(wearer)]);
+        }
+
+        // (bones, previous, world, time scale, capsules, their key, an older kind of key, whether that one counts)
+        if (parameters.Length != 8 || !parameters[5].ParameterType.IsValueType || parameters[7].ParameterType != typeof(bool)) return null;
+        var slot = cape.GetField("_extraSlot", Any);
+        var current = slot?.FieldType.GetProperty("Current", Any);
+        if (current?.PropertyType.GetField("Key", Any) is not { } key || key.FieldType != parameters[5].ParameterType) return null;
+        return (wearer, bones, previous, world) =>
+        {
+            object? set = current.GetValue(slot!.GetValue(wearer));
+            step.Invoke(wearer, [bones, previous, world, 1f, null, set is null ? null : key.GetValue(set), null, false]);
+        };
+    }
+}
+
+/// <summary>
 /// Keeps the pole and the crossbar together with the cloth while LEAF moves them. A body's chest size stretches everything on the
 /// chest bone front to back, but LEAF pins cloth to that bone without the stretch, so on a thin wearer the bar ended short of what hangs from it.
 /// The banner's cloth skeleton has two bones of its own for the pole and the bar; here they get the chest bone's pose without the stretch.
@@ -280,7 +338,7 @@ public static class StiffFrame
             if (AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType(CapeType)).FirstOrDefault(t => t is not null) is not { } cape) return;
 
             var after = new HarmonyMethod(typeof(StiffFrame), nameof(Posed));
-            context.Harmony.Patch(cape.GetMethod("Step", Any), postfix: after);
+            context.Harmony.Patch(LeafStep.Of(cape), postfix: after);
             context.Harmony.Patch(cape.GetMethod("Hold", Any, [typeof(Matrix4x4[])]), postfix: after);
             context.Log("the banner's bar keeps to the cloth on every body");
         }
@@ -384,7 +442,7 @@ public static class LaidBar
             if (s_clock is null) return;
 
             var back = new HarmonyMethod(typeof(LaidBar), nameof(Restore));
-            context.Harmony.Patch(cape.GetMethod("Step", Any), prefix: new HarmonyMethod(typeof(LaidBar), nameof(Turn)) { priority = Priority.First }, finalizer: back);
+            context.Harmony.Patch(LeafStep.Of(cape), prefix: new HarmonyMethod(typeof(LaidBar), nameof(Turn)) { priority = Priority.First }, finalizer: back);
             context.Harmony.Patch(cape.GetMethod("Hold", Any, [typeof(Matrix4x4[])]), prefix: new HarmonyMethod(typeof(LaidBar), nameof(TurnHeld)) { priority = Priority.First }, finalizer: back);
             context.Log("the banner's bar lies on the ground beside a fallen wearer");
         }
@@ -528,8 +586,7 @@ public static class HeldCloth
 
     [ThreadStatic] static Matrix4x4[]? t_previous;
     [ThreadStatic] static Matrix4x4 t_world;
-    static MethodInfo? s_step;
-    static FieldInfo? s_extraKey;
+    static Action<object, Matrix4x4[], Matrix4x4[], Matrix4x4>? s_again;
     static Func<double>? s_clock;
     static double s_frame;
     static int s_moved;
@@ -547,7 +604,7 @@ public static class HeldCloth
             if (AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType(CapeType)).FirstOrDefault(t => t is not null) is not { } cape) return;
 
             (s_written, s_off) = (cape.GetField("Written", Any), cape.GetField("Off", Any));
-            var (step, hold) = (cape.GetMethod("Step", Any), cape.GetMethod("Hold", Any, [typeof(Matrix4x4[])]));
+            var (step, hold) = (LeafStep.Of(cape), cape.GetMethod("Hold", Any, [typeof(Matrix4x4[])]));
             if (s_written is null || s_off is null || step is null || hold is null)
             {
                 context.Log("this version of LEAF does not let a held banner follow its bar");
@@ -560,8 +617,8 @@ public static class HeldCloth
 
             s_clock = AppDomain.CurrentDomain.GetAssemblies().Select(a => a.GetType("PZA.LEAF.Meitou.Cloth.ClothClock")).FirstOrDefault(t => t is not null)
                 ?.GetProperty("GameSeconds", Any | BindingFlags.Static)?.GetMethod?.CreateDelegate<Func<double>>();
-            (s_step, s_extraKey) = (step, cape.GetField("_extraKey", Any));
-            if (s_clock is null || s_extraKey is null || cape.GetMethod("StepFn", Any | BindingFlags.Static) is not { } frame || step.GetParameters().Length != 6)
+            s_again = LeafStep.Again(cape, step);
+            if (s_clock is null || s_again is null || cape.GetMethod("StepFn", Any | BindingFlags.Static) is not { } frame)
             {
                 context.Log("held banners of fallen wearers will not settle on the ground");
                 return;
@@ -598,7 +655,7 @@ public static class HeldCloth
             Volatile.Write(ref s_moved, 0);
         }
         if (Interlocked.Increment(ref s_moved) > BannerSettings.Now.Extra) return true;
-        s_step!.Invoke(__instance, [__0, previous, t_world, 1f, null, s_extraKey!.GetValue(__instance)]);
+        s_again!(__instance, __0, previous, t_world);
         return false;
     }
 
@@ -735,7 +792,7 @@ public static class LooseCloth
 
             var (rest, feel) = (Named(Native + "LeafCapeIni"), Named(Native + "LeafCapeParams"));
             s_clock = Named(Cloth + "ClothClock")?.GetProperty("GameSeconds", Any)?.GetMethod?.CreateDelegate<Func<double>>();
-            var (step, settings) = (cape.GetMethod("Step", Any), cape.GetMethod("Settings", Any));
+            var (step, settings) = (LeafStep.Of(cape), cape.GetMethod("Settings", Any));
             if (rest is null || feel is null || s_clock is null || step is null || settings is null || settings.ReturnType != rest)
             {
                 context.Log("this version of LEAF does not let the banners hang loose: they move like capes");
@@ -1132,7 +1189,21 @@ public static class RainLook
 
     /// <summary>The models with a picture layout of their own, by their names' start; every other banner has layout 1.</summary>
     static readonly (string Model, int Layout)[] s_layouts =
-        [("Banner_HolyNation", 2), ("Banner_UnitedCities", 3), ("Banner_ShekKingdom", 4), ("Banner_Fogmen", 5)];
+        [("Banner_HolyNation", 2), ("Banner_UnitedCities", 3), ("Banner_ShekKingdom", 4), ("Banner_Fogmen", 5), ("Banner_Beep", 6), ("Banner_Lon", 7),
+         ("Banner_Moon", 8), ("Banner_Blade", 9), ("Banner_Tape", 10),
+         ("Banner_Beak", 11), ("Banner_Bonedog", 12), ("Banner_Triquetra", 13),
+         ("Banner_Cleavers", 14), ("Banner_Hand", 15), ("Banner_Bowl", 16), ("Banner_Thorns", 17),
+         ("Banner_Hounds", 18), ("Banner_TradersGuild", 19), ("Banner_TechHunters", 20),
+         ("Banner_SlaveTraders", 21), ("Banner_AntiSlavers", 22), ("Banner_WesternHive", 23),
+         ("Banner_CrabRaiders", 24), ("Banner_Cannibals", 25), ("Banner_SecondEmpire", 26),
+         ("Banner_Fishmen", 27),
+         ("Banner_Flotsam", 28), ("Banner_Reavers", 29), ("Banner_SkinBandits", 30),
+         ("Banner_DustBandits", 31), ("Banner_Nomads", 32), ("Banner_Mercs", 33),
+         ("Banner_Manhunters", 34), ("Banner_RebelFarmers", 35), ("Banner_SandNinjas", 36),
+         ("Banner_StoneRats", 37), ("Banner_SwampNinjas", 38), ("Banner_BlackDragon", 39),
+         ("Banner_RedSabres", 40), ("Banner_BandOfBones", 41), ("Banner_Berserkers", 42),
+         ("Banner_BlackDog", 43), ("Banner_SkeletonBandits", 44), ("Banner_CannibalHunters", 45),
+         ("Banner_Kral", 46), ("Banner_Grayflayers", 47), ("Banner_ThrallMasters", 48)];
 
     static readonly Dictionary<CharacterId, (AttachSlot Slot, Vector4 Value)> s_given = [];
     static readonly HashSet<CharacterId> s_seen = [];
@@ -1190,7 +1261,7 @@ public static class RainLook
                     if (!(water > 0 || blood > 0)) break;
 
                     // The first number holds the layout and, so that no two banners are stained alike, one of 32 patterns.
-                    var value = new Vector4(LayoutOf(part.Mesh) + 8 * ((uint)character.Id.GetHashCode() * 2654435769u >> 27), water, blood, colour);
+                    var value = new Vector4(LayoutOf(part.Mesh) + 128 * ((uint)character.Id.GetHashCode() * 2654435769u >> 27), water, blood, colour);
                     s_seen.Add(character.Id);
                     if (s_given.TryGetValue(character.Id, out var given))
                     {
@@ -1351,6 +1422,7 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         ["96261-rebirth.mod"] = "1330-Banner.mod",         // Gorrillo Bandits
         ["42088-rebirth.mod"] = "1360-Banner.mod",         // Skeletons, whose rebels in the Holy Nation go in groups
         ["18893-rebirth.mod"] = "1400-Banner.mod",         // Fogmen
+        ["96359-rebirth.mod"] = "1460-Banner.mod",         // Fishmen
     };
 
     /// <summary>Squads that only share a faction's name in the data, or that have lost it, and would not carry its banner.</summary>
@@ -1464,15 +1536,15 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         }
         if (able.Count == 0) return;
 
-        // A Fog Prince lets nobody else carry it.
-        if (able.Any(id => IsPrince(Person(world, id)))) able.RemoveAll(id => !IsPrince(Person(world, id)));
+        // A Fog Prince or an Alpha Gurgler lets nobody else carry it.
+        if (able.Any(id => IsChief(Person(world, id)))) able.RemoveAll(id => !IsChief(Person(world, id)));
 
         ulong roll = Rng.Hash(world.Seed, Rng.Key(squad.Members[0]), _purpose, Rng.StableHash(spawn.TemplateId));
 
         // Members who join later are announced alone: the first of them takes the banner over when it was lost.
         if (able[Rng.Int(roll, able.Count)] != spawn.Character && !(spawn.IsRespawn && able.Contains(spawn.Character))) return;
         if (Person(world, spawn.Character) is not { } cold) return;
-        if (_data.Items.Create(banner, 1, IsPrince(cold) ? PrinceQuality(world, spawn.Character) : QualityFor(cold)) is not { } item) return;
+        if (_data.Items.Create(banner, 1, IsChief(cold) ? ChiefQuality(world, spawn.Character) : QualityFor(cold)) is not { } item) return;
 
         item.Section = Section;
         cold.Inventory!.Items.Add(item);
@@ -1485,15 +1557,15 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         world.Characters.TryResolveNext(id, out int slot) && world.Characters.Cold(slot) is { IsPlayer: false, Inventory: not null } cold
             && _data.Db.Find(cold.RecordId) is { Type: FcsRecordType.Character } ? cold : null;
 
-    const string FogPrince = "42028-rebirth.mod";
+    const string FogPrince = "42028-rebirth.mod", AlphaGurgler = "97659-rebirth.mod";
 
-    static bool IsPrince(CharacterCold? cold) => cold?.RecordId == FogPrince;
+    static bool IsChief(CharacterCold? cold) => cold?.RecordId is FogPrince or AlphaGurgler;
 
     /// <summary>
-    /// Fogmen fight too badly for anything above Standard, so the offerings of a Fog Prince do not follow skill: three in six are High, two are
-    /// Specialist and one is Masterwork.
+    /// Fogmen and Fishmen fight too badly for anything above Standard, so the banner of a Fog Prince or an Alpha Gurgler does not follow skill: three
+    /// in six are High, two are Specialist and one is Masterwork.
     /// </summary>
-    int PrinceQuality(World world, CharacterId id)
+    int ChiefQuality(World world, CharacterId id)
     {
         int draw = Rng.Int(Rng.Hash(world.Seed, Rng.Key(id), _purpose, Rng.StableHash("prince")), 6);
         return CharacterGenerator.QualityOfGrade(draw < 3 ? 3 : draw < 5 ? 4 : 5);

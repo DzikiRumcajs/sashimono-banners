@@ -254,6 +254,1770 @@
       "use": "bones",
       "gravity": 1.4,
       "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Lon_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Lon_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Moon_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Moon_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Blade_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Blade_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Tape_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Tape_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Beak_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Beak_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bonedog_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bonedog_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Triquetra_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Triquetra_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cleavers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cleavers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hand_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hand_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Bowl_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Bowl_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Thorns_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Thorns_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Hounds_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Hounds_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TradersGuild_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TradersGuild_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_TechHunters_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_TechHunters_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SlaveTraders_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SlaveTraders_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_AntiSlavers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_AntiSlavers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_WesternHive_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_WesternHive_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CrabRaiders_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CrabRaiders_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Cannibals_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Cannibals_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SecondEmpire_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SecondEmpire_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Fishmen_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Fishmen_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Flotsam_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Flotsam_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Reavers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Reavers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkinBandits_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkinBandits_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_DustBandits_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_DustBandits_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Nomads_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Nomads_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Mercs_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Mercs_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Manhunters_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Manhunters_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RebelFarmers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RebelFarmers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SandNinjas_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SandNinjas_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_StoneRats_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_StoneRats_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SwampNinjas_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SwampNinjas_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDragon_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDragon_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_RedSabres_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_RedSabres_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BandOfBones_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BandOfBones_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Berserkers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Berserkers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_BlackDog_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_BlackDog_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_SkeletonBandits_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_SkeletonBandits_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_CannibalHunters_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_CannibalHunters_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Kral_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Kral_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_Grayflayers_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_Grayflayers_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters_F.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_F_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters_Hive.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_Hive_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters_Skeleton.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_Skeleton_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters_MkII.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_MkII_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
+    },
+    {
+      "mesh": "Banner_ThrallMasters_Screamer.mesh",
+      "rig_mesh": "./mods/Banner/data/items/armour/meshes/Banner_ThrallMasters_Screamer_leaf.mesh",
+      "use": "bones",
+      "gravity": 1.4,
+      "wind_drag": 1.0
     }
   ]
 }

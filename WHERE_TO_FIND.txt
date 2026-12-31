@@ -27,14 +27,16 @@ Empire Peasants    Bark, Heft, Heng and Sho-Battai
 Kral's Chosen      Squin, Stack and Bad Teeth
 Mercenary Guild    Manhunter Base
 Free Traders       Drifter's Last
+With mods that let factions take over more towns (UWE, Kaizo), the same shops there sell the new owner's banner too.
 
-Your own faction's seven banners (Beak Thing, Crossed Cleavers, Bonedog, Bloody Hand, Empty Bowl, Beep, Triquetra) are not sold. Craft them at the
-clothing bench for 1 Fabrics once Clothing Manufacture is researched. They take your faction's two colours.
+Your own faction's twelve banners (Beak Thing, Crossed Cleavers, Bonedog, Bloody Hand, Empty Bowl, Beep, Triquetra, Mad Claude-Lon, Wandering
+Moon, Lone Swordsman, Old Tape, Thorn Cross) are not sold. Craft them at the clothing bench for 1 Fabrics once Clothing Manufacture is
+researched. They take your faction's two colours, except Mad Claude-Lon, Wandering Moon, Lone Swordsman and Old Tape, which keep their own.
 
 
 2. LOOTED: WHO CARRIES A BANNER
 
-One random member of each squad below wears the faction's banner. Forty-three factions have at least one such squad.
+One random member of each squad below wears the faction's banner. Forty-four factions have at least one such squad.
 Travelling squads that another mod adds for these factions carry it too.
 Many squads only exist in some states of the world. The usual ones at the start of a game come first.
 Taken from the game's data files.
@@ -91,6 +93,8 @@ Gorrillo Bandits   squads (Bonefields, Flats Lagoon), as long as their leader li
 Skeletons          rarely: the Skeleton rebels (Okran's Valley, Northern Coast, Wend), when more than one goes together
 Fogmen             packs of every size, some led by a Fog Prince (Fog Islands), nests (Fog Deathyard), lost ones when more than one goes together (Dreg), raids.
                    In a pack led by a Fog Prince the Prince carries it, always High, Specialist or Masterwork
+Fishmen            Gurgler patrols (Fishman Island, Cheater's Run, Island Lab, The Pits, The Pits East), as long as the King Gurgler lives; nests, raids.
+                   In a pack with an Alpha Gurgler the Alpha carries it, always High, Specialist or Masterwork
 
 NO BANNER
 Lone travellers, town guards, residents, shop staff, animals and slaves; drifters, other escaped slaves and lost hivers, who have no faction to show.

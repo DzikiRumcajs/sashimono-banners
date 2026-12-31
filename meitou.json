@@ -1,6 +1,6 @@
 {
   "id": "banner.slot",
-  "version": "1.6.0",
+  "version": "1.7.2",
   "apiVersion": 4,
   "assemblies": ["BannerSlot.dll"],
   "entry": "BannerSlot.BannerMod",

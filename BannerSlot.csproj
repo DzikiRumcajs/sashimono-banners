@@ -29,6 +29,7 @@
     <Compile Include="BannerMod.cs" />
     <Compile Include="BannerHeading.cs" />
     <Compile Include="BannerBlood.cs" />
+    <Compile Include="BannerShops.cs" />
   </ItemGroup>
 
   <ItemGroup>

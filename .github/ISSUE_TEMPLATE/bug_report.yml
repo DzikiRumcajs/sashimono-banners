@@ -12,7 +12,7 @@ body:
     attributes:
       label: Banner version
       description: It is at the top of README.txt in the mod's folder. In multiplayer, also check that the server and every player have the same one.
-      placeholder: "1.6"
+      placeholder: "1.7.2"
     validations:
       required: true
   - type: input
@@ -20,7 +20,7 @@ body:
     attributes:
       label: Meitou version
       description: The version the Meitou Launcher shows.
-      placeholder: "0.59.2"
+      placeholder: "0.60.0"
     validations:
       required: true
   - type: dropdown

@@ -1,5 +1,5 @@
 Sashimono: Banners of the Wasteland
-Version 1.6
+Version 1.7
 
 Banners worn on the back, for the Meitou Client.
 
@@ -29,6 +29,7 @@ To change how the cloth moves, edit gravity (weight) and wind_drag (how much win
 
 CREDITS AND LICENCE
 Made for Kenshi by Lo-Fi Games. This is an unofficial fan mod.
-Emblems of the game's own factions are redrawn after the game. The arms, skulls and bones on the Fogmen banner are Kenshi's own models.
+Emblems of the game's own factions are redrawn after the game. The arms, skulls and bones on the Fogmen banner and the fish and
+the skull on the Fishmen banner are Kenshi's own models.
 The models, pictures, code and texts were made with AI (Claude by Anthropic) under the author's direction, and the author tested the mod in the game.
 The plugin (BannerSlot.dll) is free software under the GNU GPL version 3 or later. Its code and the licence are in the "source" folder.

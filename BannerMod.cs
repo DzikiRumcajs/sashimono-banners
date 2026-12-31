@@ -26,8 +26,8 @@ using Meitou.Simulation.Items;
 using Meitou.Simulation.Population;
 using Meitou.Simulation.Saving;
 
-[assembly: System.Reflection.AssemblyVersion("1.6.0.0")]
-[assembly: System.Reflection.AssemblyFileVersion("1.6.0.0")]
+[assembly: System.Reflection.AssemblyVersion("1.7.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("1.7.0.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETCoreApp,Version=v11.0")]
 
 namespace BannerSlot;
@@ -58,6 +58,7 @@ public sealed class BannerMod : IMod
         GroundLook.Add(context);
         BannerBlood.Add(context);
         RainLook.Add(context);
+        BannerShops.Add(context);
         context.AddSystem("banner-bearers", ctx => new BannerBearers(ctx.Data, context.RngPurpose, context.Log), SystemAnchor.End);
 
         s_db = context.Data;
@@ -1132,7 +1133,21 @@ public static class RainLook
 
     /// <summary>The models with a picture layout of their own, by their names' start; every other banner has layout 1.</summary>
     static readonly (string Model, int Layout)[] s_layouts =
-        [("Banner_HolyNation", 2), ("Banner_UnitedCities", 3), ("Banner_ShekKingdom", 4), ("Banner_Fogmen", 5)];
+        [("Banner_HolyNation", 2), ("Banner_UnitedCities", 3), ("Banner_ShekKingdom", 4), ("Banner_Fogmen", 5), ("Banner_Beep", 6), ("Banner_Lon", 7),
+         ("Banner_Moon", 8), ("Banner_Blade", 9), ("Banner_Tape", 10),
+         ("Banner_Beak", 11), ("Banner_Bonedog", 12), ("Banner_Triquetra", 13),
+         ("Banner_Cleavers", 14), ("Banner_Hand", 15), ("Banner_Bowl", 16), ("Banner_Thorns", 17),
+         ("Banner_Hounds", 18), ("Banner_TradersGuild", 19), ("Banner_TechHunters", 20),
+         ("Banner_SlaveTraders", 21), ("Banner_AntiSlavers", 22), ("Banner_WesternHive", 23),
+         ("Banner_CrabRaiders", 24), ("Banner_Cannibals", 25), ("Banner_SecondEmpire", 26),
+         ("Banner_Fishmen", 27),
+         ("Banner_Flotsam", 28), ("Banner_Reavers", 29), ("Banner_SkinBandits", 30),
+         ("Banner_DustBandits", 31), ("Banner_Nomads", 32), ("Banner_Mercs", 33),
+         ("Banner_Manhunters", 34), ("Banner_RebelFarmers", 35), ("Banner_SandNinjas", 36),
+         ("Banner_StoneRats", 37), ("Banner_SwampNinjas", 38), ("Banner_BlackDragon", 39),
+         ("Banner_RedSabres", 40), ("Banner_BandOfBones", 41), ("Banner_Berserkers", 42),
+         ("Banner_BlackDog", 43), ("Banner_SkeletonBandits", 44), ("Banner_CannibalHunters", 45),
+         ("Banner_Kral", 46), ("Banner_Grayflayers", 47), ("Banner_ThrallMasters", 48)];
 
     static readonly Dictionary<CharacterId, (AttachSlot Slot, Vector4 Value)> s_given = [];
     static readonly HashSet<CharacterId> s_seen = [];
@@ -1190,7 +1205,7 @@ public static class RainLook
                     if (!(water > 0 || blood > 0)) break;
 
                     // The first number holds the layout and, so that no two banners are stained alike, one of 32 patterns.
-                    var value = new Vector4(LayoutOf(part.Mesh) + 8 * ((uint)character.Id.GetHashCode() * 2654435769u >> 27), water, blood, colour);
+                    var value = new Vector4(LayoutOf(part.Mesh) + 128 * ((uint)character.Id.GetHashCode() * 2654435769u >> 27), water, blood, colour);
                     s_seen.Add(character.Id);
                     if (s_given.TryGetValue(character.Id, out var given))
                     {
@@ -1351,6 +1366,7 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         ["96261-rebirth.mod"] = "1330-Banner.mod",         // Gorrillo Bandits
         ["42088-rebirth.mod"] = "1360-Banner.mod",         // Skeletons, whose rebels in the Holy Nation go in groups
         ["18893-rebirth.mod"] = "1400-Banner.mod",         // Fogmen
+        ["96359-rebirth.mod"] = "1460-Banner.mod",         // Fishmen
     };
 
     /// <summary>Squads that only share a faction's name in the data, or that have lost it, and would not carry its banner.</summary>
@@ -1464,15 +1480,15 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         }
         if (able.Count == 0) return;
 
-        // A Fog Prince lets nobody else carry it.
-        if (able.Any(id => IsPrince(Person(world, id)))) able.RemoveAll(id => !IsPrince(Person(world, id)));
+        // A Fog Prince or an Alpha Gurgler lets nobody else carry it.
+        if (able.Any(id => IsChief(Person(world, id)))) able.RemoveAll(id => !IsChief(Person(world, id)));
 
         ulong roll = Rng.Hash(world.Seed, Rng.Key(squad.Members[0]), _purpose, Rng.StableHash(spawn.TemplateId));
 
         // Members who join later are announced alone: the first of them takes the banner over when it was lost.
         if (able[Rng.Int(roll, able.Count)] != spawn.Character && !(spawn.IsRespawn && able.Contains(spawn.Character))) return;
         if (Person(world, spawn.Character) is not { } cold) return;
-        if (_data.Items.Create(banner, 1, IsPrince(cold) ? PrinceQuality(world, spawn.Character) : QualityFor(cold)) is not { } item) return;
+        if (_data.Items.Create(banner, 1, IsChief(cold) ? ChiefQuality(world, spawn.Character) : QualityFor(cold)) is not { } item) return;
 
         item.Section = Section;
         cold.Inventory!.Items.Add(item);
@@ -1485,15 +1501,15 @@ public sealed class BannerBearers : ICharacterSpawnObserver
         world.Characters.TryResolveNext(id, out int slot) && world.Characters.Cold(slot) is { IsPlayer: false, Inventory: not null } cold
             && _data.Db.Find(cold.RecordId) is { Type: FcsRecordType.Character } ? cold : null;
 
-    const string FogPrince = "42028-rebirth.mod";
+    const string FogPrince = "42028-rebirth.mod", AlphaGurgler = "97659-rebirth.mod";
 
-    static bool IsPrince(CharacterCold? cold) => cold?.RecordId == FogPrince;
+    static bool IsChief(CharacterCold? cold) => cold?.RecordId is FogPrince or AlphaGurgler;
 
     /// <summary>
-    /// Fogmen fight too badly for anything above Standard, so the offerings of a Fog Prince do not follow skill: three in six are High, two are
-    /// Specialist and one is Masterwork.
+    /// Fogmen and Fishmen fight too badly for anything above Standard, so the banner of a Fog Prince or an Alpha Gurgler does not follow skill: three
+    /// in six are High, two are Specialist and one is Masterwork.
     /// </summary>
-    int PrinceQuality(World world, CharacterId id)
+    int ChiefQuality(World world, CharacterId id)
     {
         int draw = Rng.Int(Rng.Hash(world.Seed, Rng.Key(id), _purpose, Rng.StableHash("prince")), 6);
         return CharacterGenerator.QualityOfGrade(draw < 3 ? 3 : draw < 5 ? 4 : 5);

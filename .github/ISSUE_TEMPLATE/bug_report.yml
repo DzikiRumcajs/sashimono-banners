@@ -1,0 +1,90 @@
+name: Bug report
+description: Something in Sashimono - Banners of the Wasteland is broken or looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. Please look through the [open reports](https://github.com/DzikiRumcajs/sashimono-banners/issues) first, in case yours is already there.
+        This page is public, so everyone can see the files you add. The log and your save can contain your Windows user name.
+  - type: input
+    id: banner
+    attributes:
+      label: Banner version
+      description: It is at the top of README.txt in the mod's folder. In multiplayer, also check that the server and every player have the same one.
+      placeholder: "1.6"
+    validations:
+      required: true
+  - type: input
+    id: meitou
+    attributes:
+      label: Meitou version
+      description: The version the Meitou Launcher shows.
+      placeholder: "0.59.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did you get the mod?
+      options:
+        - Steam Workshop
+        - Nexus Mods
+        - Built from source
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Single player or multiplayer?
+      options:
+        - Single player
+        - Multiplayer, I host
+        - Multiplayer, I join
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you saw and what you expected. If it is about one banner, name it and its quality. A screenshot helps a lot, you can drag it in here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I see it too?
+      placeholder: |
+        1. Load a save with ...
+        2. Go to ...
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: without
+    attributes:
+      label: Does it also happen without Banner?
+      description: To check, turn Banner off in the launcher and load the save, but do not save the game. Banners would disappear from it.
+      options:
+        - No, only with Banner
+        - Yes, also without Banner
+        - I have not tried
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Your mods, in load order
+      description: List all of them, or add a screenshot of the launcher's mod list. Write "only Banner" if you have no others.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: log.txt
+      description: Drag the file in here. On Windows it is usually in %LOCALAPPDATA%\Meitou\versions, in the folder of your Meitou version. Copy it right after the problem.
+  - type: textarea
+    id: save
+    attributes:
+      label: Save game
+      description: Optional, but useful for missing squads, shops or items. Zip the save's folder and drag it in here. If it is too big for GitHub, add a download link. A save from before the problem helps most.

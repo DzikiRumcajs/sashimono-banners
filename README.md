@@ -9,6 +9,10 @@ This is the source of **version 1.6**. To play, download the mod instead:
 
 It needs Meitou Client 0.49 or newer and does not work in the original Kenshi or with RE_Kenshi. [LEAF](https://steamcommunity.com/sharedfiles/filedetails/?id=3846717847) is optional and makes the cloth move.
 
+## Report a bug
+
+Use the [bug report form](https://github.com/DzikiRumcajs/sashimono-banners/issues/new?template=bug_report.yml). You need a free GitHub account.
+
 ## What is here
 
 | Path | What it is |

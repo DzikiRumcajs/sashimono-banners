@@ -2,7 +2,7 @@
 
 Source code of the Kenshi mod for the [Meitou Client](https://github.com/VlcekM/MeitouClient). It adds banners worn on the back, in the style of the Japanese sashimono: 48 faction banners and 12 for your own faction, each in six qualities, with an inventory slot of their own.
 
-This is the source of **version 1.7**. To play, download the mod instead:
+This is the source of **version 1.7.2**. To play, download the mod instead:
 
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863974625)
 - [Nexus Mods](https://www.nexusmods.com/kenshi/mods/2373)

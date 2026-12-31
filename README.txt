@@ -1,5 +1,5 @@
 Sashimono: Banners of the Wasteland
-Version 1.7
+Version 1.7.2
 
 Banners worn on the back, for the Meitou Client.
 
